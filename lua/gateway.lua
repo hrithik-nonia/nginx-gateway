@@ -1,2 +1,5 @@
-dofile("/usr/local/openresty/lua/rate_limit.lua")
-dofile("/usr/local/openresty/lua/auth_check.lua")
+local rate_limit = require "rate_limit"
+local auth_check = require "auth_check"
+
+rate_limit.check()
+auth_check.check()
